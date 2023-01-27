@@ -29,3 +29,19 @@
 - author_id references users
 - index on author_id
 - belongs_to author
+
+# likes
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null, primary key          |
+| user_id     | bigint    | not null, indexed, foreign key |
+| playlist_id | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+- user_id references users
+- playlist_id references playlists
+- index on [:playlist_id, :user_id], unique: true
+- belongs_to playlist
+- belongs_to user
