@@ -16,7 +16,7 @@
 - has_many playlists
 - has_many likes
 
-# playLists
+# playlists
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
