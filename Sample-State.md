@@ -43,7 +43,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Playlist description cannot be blank"],
+    playlistForm: ["Playlist description cannot be blank"],
   },
   session: { currentUserId: 30 }
 }
