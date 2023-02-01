@@ -28,5 +28,5 @@
 
 # likes
 
-- POST /api/likes - like a playlist
-- DELETE /api/likes/:id - unlike a playlist
+- POST /playlists/:playlist_id/likes - to create a like for a playlist
+- DELETE /playlists/:playlist_id/likes/:id - to delete a like for a playlist
