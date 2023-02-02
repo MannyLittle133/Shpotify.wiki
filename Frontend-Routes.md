@@ -10,3 +10,12 @@
 - /playlist/:playlistId/edit
 - /artists
 - /songs
+
+      <Route exact path="/" component={Home} />
+      <Route path="/login" component={Login} />
+      <Route path="/library" component={Library} />
+      <Route path="/search" component={Search} />
+      <Route path="/albums/:albumId" component={Albums} />
+      <Route path="/artists/:artistId" component={Artists} />
+      <Route path="/playlists/:playlistId" component={Playlists} />
+      <Route path="/profile" component={Profile} />
