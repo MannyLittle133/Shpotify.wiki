@@ -1,9 +1,9 @@
 - /
--- Splash
+1. Splash
 - /login
--- SessionForm
+1. SessionForm
 - /signup
--- SessionForm
+1. SessionForm
 - /users/:userId
 - /playlist/new
 - /playlist/:playlistId
