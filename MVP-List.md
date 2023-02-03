@@ -10,24 +10,28 @@ Shpotify, a Spotify clone, is a digital music, podcast, and video service that g
 - Users can use a demo login to try the site
 - Users can not use certain features without logging in (liking songs & creating playlists)
 
-## 3. Playlists & Songs (02/04, 3 days)
+## 3. Songs (02/04, 1 day)
 
 - Users will have access to the songs and playlists populated on the page
 
-## 4. Playback (02/08, 2 days)
+## 4. Playlists (02/05, 3 days)
+
+- Users will be able to create playlists from a selection of songs
+
+## 5. Playback (02/08, 2 days)
 
 - Users will be able to play albums with the play button as well as skip tracks, reverse and fast forward.
 
-## 5. Search Bar (02/10, 2 days)
+## 6. Search Bar (02/10, 2 days)
 
 - Users will be able to search for songs, albums, artists playlists
 
-## 6. CRUD (02/13, 2 days)
+## 7. CRUD (02/13, 2 days)
 
 - If logged in a user can create a playlist and like an artist
 - If logged in a user will receive recommended artists based on liked artists
 
-## 7. Production README (02/16, 0.5 days)
+## 8. Production README (02/16, 0.5 days)
 
 
 
