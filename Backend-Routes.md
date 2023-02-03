@@ -26,7 +26,8 @@
 - `DELETE` /playlists/:playlist_id/likes/:id - to delete a like for a playlist
 
 
-# likes
+# songs
 
-- `POST` /playlists/:playlist_id/likes - to create a like for a playlist
-- `DELETE` /playlists/:playlist_id/likes/:id - to delete a like for a playlist
+- `GET` /songs - Retrieves a list of all songs from the database
+- `GET` /songs/:id - Retrieves a specific song from the database
+
