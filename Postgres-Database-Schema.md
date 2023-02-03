@@ -30,7 +30,7 @@
 - index on author_id
 - belongs_to author
 
-# likes
+# playlist_songs
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -45,3 +45,31 @@
 - index on [:playlist_id, :user_id], unique: true
 - belongs_to playlist
 - belongs_to user
+
+# songs
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null, primary key          |
+| artist_id   | bigint    | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+# albums
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null, primary key          |
+| artist_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+# songs
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null, primary key          |
+| artist_id   | bigint    | not null, indexed, foreign key |
+| album_id    | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
