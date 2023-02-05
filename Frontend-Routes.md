@@ -1,5 +1,7 @@
-- /
- - /login
+- `/`
+* `splash`
+ - `/login`
+> `sessionForm`
 - /signup
 - /library
 - /search
