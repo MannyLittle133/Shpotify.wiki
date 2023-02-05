@@ -1,6 +1,6 @@
 # Users
 
-| column name     | data type | details                   |
+| `column name`   |`data type`| `details`                 |
 |-----------------|-----------|---------------------------|
 | id              | bigint    | not null, primary key     |
 | username        | string    | not null, indexed, unique |
