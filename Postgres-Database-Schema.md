@@ -64,7 +64,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-# songs
+# artists
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
