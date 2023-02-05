@@ -2,7 +2,7 @@
 > - `Splash`
 * `/login`
 > - `SessionForm`
-* /signup
+* `/signup`
 > - `SessionForm`
 * `/users/:userId`
 > - `UsersProfile`
