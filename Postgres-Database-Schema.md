@@ -51,16 +51,23 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
+| `song_id`   | bigint    | not null, indexed, foreign key |
 | `artist_id`   | bigint    | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+- song_id references songs
+- artist_id references artists
+- index on [:artist_id], unique: true
+- belongs_to artist
 
 # albums
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
-| `artist_id`   | integer   | not null, indexed, foreign key |
+| `artist_id`   | bigint  | not null, indexed, foreign key |
+| `album_id`   | bigint  | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
