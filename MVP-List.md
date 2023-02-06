@@ -26,12 +26,7 @@ Shpotify, a Spotify clone, is a digital music, podcast, and video service that g
 
 - Users will be able to search for songs, albums, artists playlists
 
-## 7. CRUD (02/13, 2 days)
-
-- If logged in a user can create a playlist and like an artist
-- If logged in a user will receive recommended artists based on liked artists
-
-## 8. Production README (02/16, 0.5 days)
+## 7. Production README (02/16, 0.5 days)
 
 
 
