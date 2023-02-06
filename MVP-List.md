@@ -14,13 +14,13 @@ Shpotify, a Spotify clone, is a digital music, podcast, and video service that g
 
 - Users will have access to the songs and playlists populated on the page
 
-## 4. Playlists (02/05, 3 days)
-
-- Users will be able to create playlists from a selection of songs
-
-## 5. Playback (02/08, 2 days)
+## 4. Playback (02/05, 3 days)
 
 - Users will be able to play albums with the play button as well as skip tracks, reverse and fast forward.
+
+## 5. Playlists (02/08, 2 days)
+
+- Users will be able to create playlists from a selection of songs
 
 ## 6. Search Bar (02/10, 2 days)
 
