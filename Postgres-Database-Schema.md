@@ -13,8 +13,8 @@
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- has_many `playlists`
-- has_many likes`
+- `has_many playlists`
+- `has_many likes`
 
 # playlists
 
