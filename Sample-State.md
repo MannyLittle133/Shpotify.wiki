@@ -28,15 +28,7 @@
         id: 25,
         username: "manny_litt"
       }
-    },
-    likes: {
-        1: {
-           id: 6, 
-           userId: 7,
-           playlistId: 9
-        }
-    }
-  },
+   },
   ui: {
     loading: true/false,
     modal: true/false
