@@ -1,4 +1,4 @@
-# Users
+# `Users`
 
 |  column name    | data type |  details                  |
 |-----------------|-----------|---------------------------|
@@ -16,7 +16,7 @@
 - `has_many playlists`
 - `has_many likes`
 
-# playlists
+# `playlists`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -30,7 +30,7 @@
 - index on `author_id`
 - `belongs_to author`
 
-# playlist_songs
+# `playlist_songs`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -46,7 +46,7 @@
 - `belongs_to playlist`
 - `belongs_to user`
 
-# songs
+# `songs`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -61,7 +61,7 @@
 - index on `[:artist_id, :song_id], unique: true`
 - `belongs_to artist`
 
-# albums
+# `albums`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -76,7 +76,7 @@
 - index on `[:artist_id, :album_id], unique: true`
 - `belongs_to artist`
 
-# artists
+# `artists`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
