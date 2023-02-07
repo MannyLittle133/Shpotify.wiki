@@ -2,33 +2,35 @@
 
 {
   entities: {
-    playlists: {
+    users: {
       1: {
-        id: 33,
-        body: "Songs that help me study",
-        authorId: 6,
-      },
-      2: {
-        id: 17,
-        body: "Ready for the gym",
-        authorId: 38,
-      },
-      3: {
-        id: 45,
-        body: "Songs for my morning commute",
-        authorId: 23,
+        id: 1,
+        name: "Chief Keef",
+        age: 300
       }
     },
-    users: {
-      11: {
-        id: 26,
-        username: "musicLover123",       
-      },
-      25: {
-        id: 25,
-        username: "manny_litt"
+    playlists: {
+      1: {
+        id: 1,
+        name: "My Playlist",
+        songIds: [1, 2, 3]
       }
-   },
+    },
+    songs: {
+      1: {
+        id: 1,
+        name: "Sosa",
+        artistId: 1
+      }
+    },
+    albums: {
+      1: {
+        id: 1,
+        name: "Finally Rich",
+        songIds: [1, 2, 3]
+      }
+    },
+
   ui: {
     loading: true/false,
     modal: true/false
@@ -38,6 +40,7 @@
     playlistForm: ["Playlist description cannot be blank"],
   },
   session: { currentUserId: 30 }
+  }
 }
 
 ```
