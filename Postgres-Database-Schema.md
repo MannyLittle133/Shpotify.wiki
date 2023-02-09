@@ -51,7 +51,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
-| `song_id`   | bigint    | not null, indexed, foreign key |
+| `album_name`   | string   | not null, indexed |
 | `artist_id`   | bigint    | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
@@ -61,33 +61,3 @@
 - index on `[:artist_id, :song_id], unique: true`
 - `belongs_to artist`
 
-# `albums`
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`          | bigint    | not null, primary key          |
-| `artist_id`   | bigint  | not null, indexed, foreign key |
-| `album_id`   | bigint  | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-
-- `album_id` references `albums`
-- `artist_id` references `artists`
-- index on `[:artist_id, :album_id], unique: true`
-- `belongs_to artist`
-
-# `artists`
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`          | bigint    | not null, primary key          |
-| `artist_id`   | bigint    | not null, indexed, foreign key |
-| `album_id`    | bigint   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-
-- `album_id` references `albums`
-- `artist_id` references `artists`
-- index on `[:artist_id, :album_id], unique: true`
-- `has_many songs`
-- `has_many albums`
